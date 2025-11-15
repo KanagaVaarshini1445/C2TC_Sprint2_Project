@@ -1,38 +1,80 @@
-.App {
+/* Employee List Container */
+.employee-list-container {
+  margin-top: 40px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Title */
+.records-title {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1a3c8f;
+  margin-bottom: 25px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Wrapper for all cards */
+.cards-wrapper {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 25px;
+  padding: 10px;
+}
+
+/* Each employee card */
+.employee-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  width: 80%;
+  margin: 0 auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+  border-left: 8px solid #4c6ef5;
+  transition: transform .2s ease;
+}
+
+.employee-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Details inside card */
+.card-details {
+  text-align: left;
+  margin-bottom: 15px;
+  line-height: 1.7;
+  font-size: 15px;
+}
+
+/* Buttons */
+.card-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.edit-btn {
+  padding: 8px 18px;
+  background: #ffc107;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  padding: 8px 18px;
+  background: #ff4d4d;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
   color: white;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.delete-btn:hover {
+  background: #d93636;
 }
